@@ -23,7 +23,7 @@
 
 //#include "rarVersion.hh"
 
-#include "Riostream.h"
+#include <iostream>
 
 #include "RooRelBreitWigner.h"
 #include "RooAbsReal.h"

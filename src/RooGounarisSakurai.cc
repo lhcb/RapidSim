@@ -20,7 +20,7 @@
 // END_HTML
 //
 
-#include "Riostream.h"
+#include <iostream>
 
 #include "RooGounarisSakurai.h"
 #include "RooAbsReal.h"

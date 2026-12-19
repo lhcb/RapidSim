@@ -61,10 +61,10 @@ bool RapidExternalEvtGen::decay(std::vector<RapidParticle*>& parts) {
 			theParticle = theParticle->getDaug(0);
 		}
 
-		uint nChildren = nExpectedChildren.front();
+		unsigned int nChildren = nExpectedChildren.front();
 
 		// Loop over the daughter tracks
-		for (uint iChild = 0; iChild < nChildren; ++iChild) {
+		for (unsigned int iChild = 0; iChild < nChildren; ++iChild) {
 			EvtParticle* child = theParticle->getDaug(iChild);
 
 			if (child != 0) {
@@ -84,7 +84,7 @@ bool RapidExternalEvtGen::decay(std::vector<RapidParticle*>& parts) {
 		}
 
 		// Clean up any PHOTOS photons
-		for (uint iChild = nChildren; iChild < theParticle->getNDaug(); ++iChild) {
+		for (unsigned int iChild = nChildren; iChild < theParticle->getNDaug(); ++iChild) {
 			delete theParticle->getDaug(iChild);
 		}
 		delete theParticle;
@@ -123,7 +123,7 @@ bool RapidExternalEvtGen::setupGenerator() {
 	std::list<EvtDecayBase*> extraModels;
 
 	// Define the random number generator
-	uint seed = gRandom->TRandom::GetSeed();
+	unsigned int seed = gRandom->TRandom::GetSeed();
 	randomEngine = new EvtMTRandomEngine(seed);
 
 	bool useEvtGenRandom(false);
